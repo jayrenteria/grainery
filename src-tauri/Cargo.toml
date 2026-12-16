@@ -29,7 +29,7 @@ chrono = { version = "0.4", default-features = true }
 ed25519-dalek = { version = "2", default-features = false, features = ["std"] }
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 semver = "1"
-sha2 = "0.10"
+sha2 = "0.11"
 zip = { version = "9", default-features = false, features = ["deflate"] }
 printpdf = "0.7"
 owned_ttf_parser = "0.25"
